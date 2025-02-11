@@ -1,5 +1,3 @@
-# Basic Geomtric Computations
-
 ## Naming 
 
 ### Prefixes
